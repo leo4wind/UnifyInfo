@@ -3,15 +3,22 @@
     "name": "Financial Times",
     "description": "金融时报新闻",
     "url": "https://www.ft.com/rss/home",
-    "lastUpdate": "2026-12-17T23:15:10.796Z"
+    "lastUpdate": "2026-12-18T03:07:12.474Z"
   },
   "items": [
     {
-      "title": "Cash App owner Block pays nearly $1bn to settle US money laundering probe",
-      "link": "https://www.ft.com/content/74f7270a-95e7-4d3d-ab95-21d0ec741f4c?syn-25a6b1a6=1",
-      "description": "Company admits criminal conduct over failures to prevent transactions financing offences including child exploitation",
-      "pubDate": "Thu, 17 Dec 2026 22:18:24 GMT",
-      "timestamp": 1797545904000
+      "title": "Bank of Japan raises rates to 31-year high",
+      "link": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1",
+      "description": "Quarter-point rise comes as Japanese inflation accelerates to its quickest pace in a year",
+      "pubDate": "Fri, 18 Dec 2026 03:00:05 GMT",
+      "timestamp": 1797562805000
+    },
+    {
+      "title": "Trump’s allies turn on each other as president’s grip on Washington slips",
+      "link": "https://www.ft.com/content/21a741bb-3548-47b0-8753-bcb5710b305b?syn-25a6b1a6=1",
+      "description": "Howard Lutnick lashes out at Scott Bessent as Republicans join effort to overturn president’s veto of Epstein bill",
+      "pubDate": "Fri, 18 Dec 2026 01:30:36 GMT",
+      "timestamp": 1797557436000
     },
     {
       "title": "New York passes bill targeting Amazon delivery model",
@@ -19,13 +26,6 @@
       "description": "Legislation backed by mayor Zohran Mamdani will make it mandatory for delivery operators to be licensed",
       "pubDate": "Thu, 17 Dec 2026 21:25:11 GMT",
       "timestamp": 1797542711000
-    },
-    {
-      "title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
-      "link": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
-      "description": "Nvidia leads way higher after weeks of volatile trading on Wall Street",
-      "pubDate": "Thu, 17 Dec 2026 21:13:00 GMT",
-      "timestamp": 1797541980000
     },
     {
       "title": "Lutnick blames Bessent and other Trump officials over Nvidia scandal",
@@ -49,11 +49,18 @@
       "timestamp": 1797535826000
     },
     {
-      "title": "ECB raises interest rates a quarter point to 2.75%",
-      "link": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
-      "description": "Central bank revises up inflation forecasts despite sharp fall in energy prices",
-      "pubDate": "Thu, 17 Dec 2026 16:47:17 GMT",
-      "timestamp": 1797526037000
+      "title": "Democrats probe Trump DoJ’s ‘failure’ to investigate Jensen Huang case",
+      "link": "https://www.ft.com/content/b236bcdf-80b3-4f05-9e0c-9e54a0e0f125?syn-25a6b1a6=1",
+      "description": "Jamie Raskin, who is set to lead the House judiciary committee, demands interviews with FBI and justice department officials",
+      "pubDate": "Thu, 17 Dec 2026 17:05:57 GMT",
+      "timestamp": 1797527157000
+    },
+    {
+      "title": "AI’s next frontier is the factory floor",
+      "link": "https://www.ft.com/content/f52c7fca-9a64-40e5-a237-71c60d5e36ba?syn-25a6b1a6=1",
+      "description": "Intelligent robots could boost manufacturing, alleviate labour shortages and strengthen economic security",
+      "pubDate": "Thu, 17 Dec 2026 17:00:20 GMT",
+      "timestamp": 1797526820000
     },
     {
       "title": "AI’s new model: Breaking windows and then getting paid to fix them",
@@ -70,5 +77,5 @@
       "timestamp": 1797483609000
     }
   ],
-  "total": 9
+  "total": 10
 }
