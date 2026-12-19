@@ -3,22 +3,29 @@
     "name": "Financial Times",
     "description": "金融时报新闻",
     "url": "https://www.ft.com/rss/home",
-    "lastUpdate": "2026-12-18T23:13:41.517Z"
+    "lastUpdate": "2026-12-19T03:00:48.442Z"
   },
   "items": [
+    {
+      "title": "Trump holds meeting with feuding cabinet members Lutnick and Bessent",
+      "link": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1",
+      "description": "Tensions between the commerce and Treasury secretaries have spilled into the open over the Nvidia scandal",
+      "pubDate": "Fri, 18 Dec 2026 23:46:30 GMT",
+      "timestamp": 1797637590000
+    },
+    {
+      "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
+      "link": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
+      "description": "Special forces operative made more than $400,000 from prediction market trades on Venezuela raid",
+      "pubDate": "Fri, 18 Dec 2026 23:30:31 GMT",
+      "timestamp": 1797636631000
+    },
     {
       "title": "Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief",
       "link": "https://www.ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61?syn-25a6b1a6=1",
       "description": "Murder of Brian Thompson has become a flashpoint for public anger over the US healthcare system",
       "pubDate": "Fri, 18 Dec 2026 22:58:07 GMT",
       "timestamp": 1797634687000
-    },
-    {
-      "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
-      "link": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
-      "description": "Special forces operative made more than $400,000 from prediction market trades on Venezuela raid",
-      "pubDate": "Fri, 18 Dec 2026 22:32:13 GMT",
-      "timestamp": 1797633133000
     },
     {
       "title": "Cambridge university chancellor investigated over sexual misconduct allegations",
@@ -63,5 +70,5 @@
       "timestamp": 1797597010000
     }
   ],
-  "total": 8
+  "total": 9
 }
