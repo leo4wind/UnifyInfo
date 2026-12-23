@@ -3,71 +3,134 @@
     "name": "Bloomberg",
     "description": "彭博社新闻",
     "url": "https://feeds.bloomberg.com/markets/news.rss",
-    "lastUpdate": "2026-12-23T03:57:51.883Z"
+    "lastUpdate": "2026-12-23T11:07:49.343Z"
   },
   "items": [
     {
-      "title": "Thai Startup’s IPO Defies Worst Listing Slump in 24 Years",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-23/thai-startup-s-ipo-defies-worst-listing-slump-in-24-years",
-      "description": "Thailand’s first venture capital-backed startup to go public is offering a rare bright spot for a stock market where new listings have fallen to the lowest level in at least 24 years despite a double-",
-      "pubDate": "Wed, 23 Dec 2026 03:53:06 GMT",
-      "timestamp": 1797997986000
+      "title": "China Orders Property Tycoon to Pay Taxes on Her Offshore Wealth",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-23/china-orders-property-tycoon-to-pay-taxes-on-her-offshore-wealth",
+      "description": "China has named one of the country’s wealthiest real estate tycoons in a public notice ordering five rich individuals to pay their taxes, the latest sign of an intensifying tax clampdown that has spre",
+      "pubDate": "Wed, 23 Dec 2026 10:43:31 GMT",
+      "timestamp": 1798022611000
     },
     {
-      "title": "Industrial Metals Fall as Chip Export Concerns Sap Risk Appetite",
+      "title": "Weakest Borrowers Face a $2.1 Trillion Debt Wall They Can’t Escape",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-23/weakest-borrowers-face-a-2-1-trillion-debt-wall-they-can-t-escape",
+      "description": "A $2.1 trillion debt maturity wall is looming for the weakest borrowers.",
+      "pubDate": "Wed, 23 Dec 2026 10:40:51 GMT",
+      "timestamp": 1798022451000
+    },
+    {
+      "title": "Boeing Wins $6.8 Billion Jet Order From Taiwan’s Eva Air",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-23/boeing-wins-6-8-billion-jet-order-from-taiwan-s-eva-air",
+      "description": "Boeing Co. secured an order for 16 widebody jets from Taiwan’s Eva Airways Corp. in a deal valued at $6.8 billion, marking another commercial win for one of the largest US exporters.",
+      "pubDate": "Wed, 23 Dec 2026 09:47:52 GMT",
+      "timestamp": 1798019272000
+    },
+    {
+      "title": "Hong Kong Banks Take All 10 Billion Yuan in HKMA’s Debut Tender",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-23/hong-kong-banks-take-all-10-billion-yuan-in-hkma-s-debut-tender",
+      "description": "Hong Kong banks took all 10 billion yuan ($1.5 billion) on offer in the debut tender of the monetary authority’s new offshore yuan liquidity tool, pointing to solid initial demand for the short-term f",
+      "pubDate": "Wed, 23 Dec 2026 09:18:09 GMT",
+      "timestamp": 1798017489000
+    },
+    {
+      "title": "Japan Moves to Curb Shareholder Rights Amid Activist Concerns",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-23/japan-moves-to-curb-shareholder-rights-amid-activist-concerns",
+      "description": "Japan is moving to tighten requirements for submitting shareholder proposals, potentially weakening the influence of smaller investors after years of corporate governance reforms.",
+      "pubDate": "Wed, 23 Dec 2026 09:01:53 GMT",
+      "timestamp": 1798016513000
+    },
+    {
+      "title": "Hiroshima and Nagasaki: The Radiation Secret",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-23/hiroshima-and-nagasaki-the-radiation-secret-video",
+      "description": "Eighty years after the US dropped atomic bombs on the Japanese cities of Hiroshima and Nagasaki, the true dangers of radiation are still being uncovered. Bloomberg Investigates reveals how American sc",
+      "pubDate": "Wed, 23 Dec 2026 09:00:59 GMT",
+      "timestamp": 1798016459000
+    },
+    {
+      "title": "JPM's Bilton Sees Good Setup for Risk Assets in 2027",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-23/jpm-s-bilton-sees-good-setup-for-risk-assets-in-2027-video",
+      "description": "John Bilton, JPMorgan Asset management multi-asset solutions strategic research head, discusses the outlook for risk assets in 2027. Speaking on Bloomberg Television, he says \"we are seeing an evoluti",
+      "pubDate": "Wed, 23 Dec 2026 08:51:08 GMT",
+      "timestamp": 1798015868000
+    },
+    {
+      "title": "Kenya Declares Itself Ebola-Free After 42 Days of No Infections",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-23/kenya-declares-itself-ebola-free-after-42-days-of-no-infections",
+      "description": "Kenya is officially free of Ebola following 42 consecutive days without a new confirmed infection, bringing an end to the Bundibugyo virus outbreak that has killed two people in the East African natio",
+      "pubDate": "Wed, 23 Dec 2026 08:47:07 GMT",
+      "timestamp": 1798015627000
+    },
+    {
+      "title": "PCE to Reinforce Dollar G10 Advantage: Market Analysis",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-23/pce-to-reinforce-dollar-g10-advantage-3-min-mliv-video",
+      "description": "Anna Edwards, Tom Mackenzie and Adam Linton break down today's key themes for analysts and investors on \"Bloomberg: The Opening Trade.\" (Source: Bloomberg)",
+      "pubDate": "Wed, 23 Dec 2026 08:34:28 GMT",
+      "timestamp": 1798014868000
+    },
+    {
+      "title": "European Stocks Rise for a Fifth Day With Boost From Lower Oil",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-23/european-stocks-rise-for-a-fifth-day-with-boost-from-lower-oil",
+      "description": "European stocks extended their gains to a fifth session, with travel and leisure shares among the top performers following a retreat in oil prices.",
+      "pubDate": "Wed, 23 Dec 2026 08:22:36 GMT",
+      "timestamp": 1798014156000
+    },
+    {
+      "title": "British Tin Can Fights for Its Own Survival",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-23/british-tin-can-fights-for-its-own-survival-video",
+      "description": "This should be the UK can industry’s moment. Instead, it’s grappling with an existential crisis, explains Brendan Murray. (Source: Bloomberg)",
+      "pubDate": "Wed, 23 Dec 2026 08:17:23 GMT",
+      "timestamp": 1798013843000
+    },
+    {
+      "title": "European Gas Fluctuates",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-23/european-gas-fluctuates-video",
+      "description": "European natural gas fluctuated after US President Donald Trump said there’s no immediate plan to attack Iran. Meanwhile, concerns around disruptions to gas supplies continue as two liquefied natural ",
+      "pubDate": "Wed, 23 Dec 2026 08:13:43 GMT",
+      "timestamp": 1798013623000
+    },
+    {
+      "title": "European Gas Fluctuates as US Rules Out Immediate Strike on Iran",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-23/european-gas-fluctuates-as-us-rules-out-immediate-strike-on-iran",
+      "description": "European natural gas fluctuated after US President Donald Trump said there’s no immediate plan to attack Iran even as strikes on tankers in the Middle East escalated.",
+      "pubDate": "Wed, 23 Dec 2026 07:51:04 GMT",
+      "timestamp": 1798012264000
+    },
+    {
+      "title": "Trump Says No Immediate Iran Strike Plan as Tanker Attacks Push Oil Higher",
+      "link": "https://www.bloomberg.com/news/videos/2026-12-23/horizons-middle-east-africa-12-23-2026-video",
+      "description": "Horizons Middle East & Africa is your daily spotlight on one of the world's fastest-growing regions. Live from Dubai, we bring you the latest global markets and analysis, plus news-making interviews, ",
+      "pubDate": "Wed, 23 Dec 2026 07:47:48 GMT",
+      "timestamp": 1798012068000
+    },
+    {
+      "title": "World Bank Approves $400 Million Budget Support for Senegal",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-23/world-bank-approves-400-million-budget-support-for-senegal",
+      "description": "The World Bank approved a new package of fiscal support for Senegal, part of international efforts to help the country restore financial stability after the disclosure of previously unreported debt.",
+      "pubDate": "Wed, 23 Dec 2026 07:45:08 GMT",
+      "timestamp": 1798011908000
+    },
+    {
+      "title": "UK’s FTSE 100 Offers a Haven from Tech Stock Turmoil",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-23/uk-s-ftse-100-offers-a-haven-from-tech-stock-turmoil",
+      "description": "UK and European stocks are poised to outperform",
+      "pubDate": "Wed, 23 Dec 2026 07:37:56 GMT",
+      "timestamp": 1798011476000
+    },
+    {
+      "title": "Copper Wavers as US Chip Curbs Weigh on Broader Risk Appetite",
       "link": "https://www.bloomberg.com/news/articles/2026-12-23/industrial-metals-fall-as-chip-export-concerns-sap-risk-appetite",
-      "description": "Industrial metals fell as renewed concerns over US restrictions on chip exports dampened risk appetite across financial markets.",
+      "description": "Copper wavered as renewed concerns over US restrictions on chip exports dampened risk appetite across financial markets.",
       "pubDate": "Wed, 23 Dec 2026 03:49:04 GMT",
       "timestamp": 1797997744000
     },
     {
-      "title": "India Rupee Extends Slide as Oil Rebounds, Inflows Slow",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-12-23/india-rupee-extends-slide-as-oil-rebounds-inflows-slow",
-      "description": "The rupee fell for the fifth straight day, its longest losing streak in more than three months.",
-      "pubDate": "Wed, 23 Dec 2026 02:35:16 GMT",
-      "timestamp": 1797993316000
-    },
-    {
-      "title": "Swap Traders Bet Taiwan Isn’t Done With Interest Rate Hikes Yet",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-23/swap-traders-bet-taiwan-isn-t-done-with-interest-rate-hikes-yet",
-      "description": "Markets are now fully pricing in another interest-rate increase from Taiwan’s central bank by the end of 2027, a shift from before last week’s policy decision, when expectations centered largely on a ",
-      "pubDate": "Wed, 23 Dec 2026 02:04:54 GMT",
-      "timestamp": 1797991494000
-    },
-    {
-      "title": "Ping-Pong Trades Swell Premiums in World’s No. 1 Warrants Market",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-23/ping-pong-trades-swell-premiums-in-world-s-no-1-warrants-market",
-      "description": "In the Hong Kong warrants market, the biggest of its kind in the world, the premium that investors pay to own heavily traded securities comes with a twist — and a buyer-beware warning.",
-      "pubDate": "Wed, 23 Dec 2026 01:01:16 GMT",
-      "timestamp": 1797987676000
-    },
-    {
-      "title": "More Australians Selling Homes at Loss",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-23/more-australians-selling-homes-at-loss-video",
-      "description": "More Australians are having to offload their homes at a loss as a plummeting property market slashes the value of houses and apartments. More than 5% of sales in the three months through September wer",
-      "pubDate": "Wed, 23 Dec 2026 00:36:24 GMT",
-      "timestamp": 1797986184000
-    },
-    {
-      "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
+      "title": "Gold Steadies as Traders Await Key Inflation Data for Rate Clues",
       "link": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
-      "description": "Gold held a decline as concerns deepened over rising oil prices and further interest-rate hikes by the Federal Reserve.",
+      "description": "Gold steadied as investors awaited US inflation data that could shift expectations for further interest-rate hikes by the Federal Reserve.",
       "pubDate": "Tue, 22 Dec 2026 23:55:51 GMT",
       "timestamp": 1797983751000
-    },
-    {
-      "title": "Grab to Hike Singapore Customer Fees to Fund Worker Pensions",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-22/grab-to-hike-singapore-customer-fees-to-fund-worker-pensions",
-      "description": "Grab Holdings Ltd. will raise platform fees for users in Singapore from Jan. 1, citing higher mandatory pension contributions for gig workers.",
-      "pubDate": "Tue, 22 Dec 2026 23:36:18 GMT",
-      "timestamp": 1797982578000
-    },
-    {
-      "title": "Woodside Ships First LNG From $12.5 Billion Scarborough Project",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-22/woodside-ships-first-lng-from-12-5-billion-scarborough-project",
-      "description": "Woodside Energy Group Ltd. shipped the first liquefied natural gas cargo from its $12.5 billion Scarborough project, a key part of the Australian producer’s plans to increase sales volumes by about a ",
-      "pubDate": "Tue, 22 Dec 2026 23:20:13 GMT",
-      "timestamp": 1797981613000
     },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 23",
@@ -77,74 +140,11 @@
       "timestamp": 1797980560000
     },
     {
-      "title": "KB Home Sees Rocky Start to 2027 as Borrowing Costs Stay High",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-22/kb-home-sees-rocky-start-to-2027-as-borrowing-costs-stay-high",
-      "description": "KB Home sees revenue shrinking in the first quarter following a steep annual decline, falling short of expectations amid high mortgage rates and weak demand.",
-      "pubDate": "Tue, 22 Dec 2026 22:39:05 GMT",
-      "timestamp": 1797979145000
-    },
-    {
-      "title": "Stephen Yalof Says Shoppers Remain “Relentless” Despite Headwinds",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-22/yalof-says-shoppers-are-relentless-despite-headwinds-video",
-      "description": "Tanger President and CEO Stephen Yalof says shoppers are continuing to visit Tanger locations and spend during the holiday season despite inflation, high gas prices and lingering tariff effects. He po",
-      "pubDate": "Tue, 22 Dec 2026 22:38:32 GMT",
-      "timestamp": 1797979112000
-    },
-    {
-      "title": "Inside NATO, Palantir Faces Rivals and Mistrust Over AI-Assisted Targeting",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-22/inside-nato-palantir-faces-rivals-and-mistrust-over-ai-assisted-targeting",
-      "description": "At Latvia’s largest military base, a NATO experiment is trying to deliver a faster and more lethal version of war without harming civilians. Katrina Manson reports. (Source: Bloomberg)",
-      "pubDate": "Tue, 22 Dec 2026 22:34:42 GMT",
-      "timestamp": 1797978882000
-    },
-    {
-      "title": "Rob Meyerson Calls SpaceX’s Starship Double Catch Transformational for Reusable Spaceflight",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-22/meyerson-spacex-double-catch-transforms-spaceflight-video",
-      "description": "SpaceX completed the first recovery of both parts of its Starship rocket in one mission, catching the booster at the launch tower and landing the spacecraft at the launch pad. Rob Meyerson, former Blu",
-      "pubDate": "Tue, 22 Dec 2026 22:32:44 GMT",
-      "timestamp": 1797978764000
-    },
-    {
-      "title": "Asian Stocks Fall on Concern Over US Chip Curbs: Markets Wrap",
+      "title": "US Stock Futures Edge Up Ahead of Inflation Report: Markets Wrap",
       "link": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
-      "description": "Asia’s benchmark stock index fell with US equity futures as concern over tighter curbs on US chip exports outweighed a report that President Donald Trump expressed skepticism about the bill.",
+      "description": "Selling pressure in US stocks is fading as investors await an inflation report Wednesday that will help shape the Federal Reserve’s decision on whether to hike interest rates next month.",
       "pubDate": "Tue, 22 Dec 2026 22:05:38 GMT",
       "timestamp": 1797977138000
-    },
-    {
-      "title": "What China Is Doing to Save Its Stock Market",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-22/china-s-market-rescue-squad-video",
-      "description": "Beijing is stepping up efforts to support its stock market, a crucial source of funding for its AI ambitions. Can its “National Team” restore investor confidence? (Source: Bloomberg)",
-      "pubDate": "Tue, 22 Dec 2026 22:00:59 GMT",
-      "timestamp": 1797976859000
-    },
-    {
-      "title": "Venezuela Grants Shell Exploration License for Offshore Field",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-22/venezuela-grants-shell-exploration-license-for-offshore-field",
-      "description": "Venezuela granted Shell Plc exploration rights to a large offshore natural gas field, expanding the energy giant’s presence in the South American country.",
-      "pubDate": "Tue, 22 Dec 2026 21:59:22 GMT",
-      "timestamp": 1797976762000
-    },
-    {
-      "title": "South Korea’s BOK Relocation Plan Prompts Head-Shaving Protest",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-22/korea-to-unveil-financial-institutions-for-relocation-from-seoul",
-      "description": "The Bank of Korea’s union will hold a head-shaving demonstration to protest the government’s plans to move the central bank away from Seoul as part of a broader relocation campaign meant to ease conge",
-      "pubDate": "Tue, 22 Dec 2026 21:00:00 GMT",
-      "timestamp": 1797973200000
-    },
-    {
-      "title": "SpaceX Lands Starship, Completes First-Ever Double Catch",
-      "link": "https://www.bloomberg.com/news/videos/2026-12-22/spacex-lands-starship-completes-first-ever-double-catch-video",
-      "description": "SpaceX landed its Starship spacecraft back at the launchpad on Tuesday, completing the first successful recovery of both parts of the giant rocket in the same mission.  The company returned the spacec",
-      "pubDate": "Tue, 22 Dec 2026 20:06:41 GMT",
-      "timestamp": 1797970001000
-    },
-    {
-      "title": "Gold Drop Extends as Traders Weigh Energy-Driven Inflation Risks",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
-      "description": "Gold slid as rising energy prices stoked inflation concerns and reinforced bets the Federal Reserve would need to raise interest-rates.",
-      "pubDate": "Mon, 21 Dec 2026 23:45:50 GMT",
-      "timestamp": 1797896750000
     }
   ],
   "total": 20
