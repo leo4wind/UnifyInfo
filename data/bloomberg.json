@@ -3,9 +3,16 @@
     "name": "Bloomberg",
     "description": "彭博社新闻",
     "url": "https://feeds.bloomberg.com/markets/news.rss",
-    "lastUpdate": "2026-12-26T23:13:08.496Z"
+    "lastUpdate": "2026-12-27T03:20:14.889Z"
   },
   "items": [
+    {
+      "title": "Colombia’s De la Espriella Targets 40% Government Spending Cut",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut",
+      "description": "Colombian President Abelardo de la Espriella notified ministers of his intention to start cutting bureaucratic costs by 40%, following the approval of his economic rescue package earlier this month.",
+      "pubDate": "Sat, 26 Dec 2026 23:56:56 GMT",
+      "timestamp": 1798329416000
+    },
     {
       "title": "Christmas Saturday Special",
       "link": "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video",
@@ -56,5 +63,5 @@
       "timestamp": 1798258399000
     }
   ],
-  "total": 7
+  "total": 8
 }
